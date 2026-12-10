@@ -11,7 +11,6 @@
 [![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-2.3.2-44798B?style=flat-square)](https://stable-baselines3.readthedocs.io/)
 [![Gymnasium](https://img.shields.io/badge/Gymnasium-0.29.1-438A5E?style=flat-square)](https://gymnasium.farama.org/)
 [![PPO](https://img.shields.io/badge/Algorithm-PPO-D9424B?style=flat-square)](https://arxiv.org/abs/1707.06347)
-[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
 [![CPU CI](https://github.com/ritikyadav9818/autonomous-racecar-using-proximal-policy-optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/ritikyadav9818/autonomous-racecar-using-proximal-policy-optimization/actions/workflows/ci.yml)
 
 [Overview](#overview) · [Demo](#demo) · [Architecture](#architecture) · [Results](#results) · [Getting started](#getting-started)
