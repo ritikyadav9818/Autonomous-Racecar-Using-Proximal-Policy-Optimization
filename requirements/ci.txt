@@ -1,0 +1,7 @@
+# CPU smoke-test scope; install CPU torch==2.10.0 separately first.
+numpy==1.26.4
+stable-baselines3==2.3.2
+gymnasium[box2d]==0.29.1
+pygame==2.5.2
+Pillow==11.3.0
+cloudpickle==3.1.2

@@ -1,15 +1,22 @@
 # Python
 __pycache__/
 *.pyc
+.pytest_cache/
 
-# Virtual environment
+# Virtual environments and private configuration
 venv/
+.venv/
+env/
+.env
+.env.*
+!.env.example
 
 # Logs
 logs/
 
-# Intermediate checkpoints
+# Local intermediate and final checkpoints (the best model remains tracked)
 models/checkpoints/
+models/ppo_carracing_final.zip
 
 # Jupyter
 .ipynb_checkpoints/
