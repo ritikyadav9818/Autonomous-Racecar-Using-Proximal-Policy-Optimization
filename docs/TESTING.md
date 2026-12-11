@@ -17,7 +17,7 @@ The artifact checker validates source syntax, best-model hash/metadata, finite p
 
 ## Validation status and limitations
 
-The repository's artifact checks and complete seeded CPU driving episode have been successfully validated through GitHub Actions. The CPU smoke test completed 1,000 steps with a reward of 714.81.
+The repository's seven artifact-check groups and seeded CPU driving smoke tests have been successfully validated through GitHub Actions. Inspected runs completed 1,000 steps with observed rewards of 714.81 and 14.81. Both runs passed the functional checks, but the reward variation means deterministic driving performance has not been established.
 
 This confirms functional model loading and environment execution, rather than general policy performance. No fresh 20-episode evaluation, GPU execution, retraining or checkpoint-to-checkpoint driving comparison is claimed.
 
