@@ -18,7 +18,7 @@ py -3.10 -m venv .venv
 
 If Box2D cannot build, install SWIG and the relevant C/C++ build tools for your OS; do not upgrade Gymnasium to a version that removes `CarRacing-v2` as a blind fix. On Ubuntu, `sudo apt-get install swig build-essential` provides build prerequisites. See [Gymnasium Box2D setup](https://gymnasium.farama.org/v1.0.0/environments/box2d/) for the build prerequisite explanation; retain the historical Gymnasium version above. On Linux use `python3.10 -m venv .venv` and `.venv/bin/python` instead of the Windows executable. On macOS use a compatible PyTorch CPU build for your architecture from the official installer instructions; the Linux/Windows CPU wheel index command is not asserted to work there.
 
-The new CPU smoke scope does not require TensorFlow or video encoders. It is a proposed pinned validation environment, separate from the original training requirements; the exact integrated stack must pass CI before calling it verified. The artifact checks ran locally on Python 3.13 and PyTorch 2.10 CPU, but Box2D/SB3 were unavailable in that environment.
+The CPU smoke-test environment does not require TensorFlow or video encoders. The pinned validation environment has successfully passed artifact verification and the driving smoke test through GitHub Actions on Linux. It remains separate from the original GPU training environment. Local artifact checks also passed on Python 3.13 and PyTorch 2.10 CPU, although Box2D and Stable-Baselines3 were unavailable in that local verification environment.
 
 ## Full runtime and GPU training
 
