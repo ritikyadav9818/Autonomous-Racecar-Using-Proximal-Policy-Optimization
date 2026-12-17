@@ -30,6 +30,12 @@ python -c "import torch; print(torch.__version__, torch.version.cuda, torch.cuda
 
 Avoid changing the working training environment just to test this repository. CPU inference is sufficient for the smoke check.
 
+## Dependency security and compatibility
+
+The historical Python 3.10 environment is preserved for reproducibility. Compatible security updates were applied locally to Certifi, urllib3, fsspec and Werkzeug, followed by a successful CPU driving smoke test.
+
+Some security fixes require newer Python versions. An OpenCV–NumPy dependency conflict also remains in the historical environment. Major upgrades are deferred to preserve the existing training setup. Use trusted local inputs and model archives only.
+
 ## Original scripts and outputs
 
 Run from the repository root with dependencies installed:
